@@ -1,0 +1,336 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 142 100% 50%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 142 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 142 100% 50%;
+
+    --radius: 1rem;
+
+    /* Custom tokens */
+    --neon-green: 142 100% 50%;
+    --neon-green-glow: 142 100% 50%;
+    --glass-bg: 0 0% 10% / 0.4;
+    --glass-border: 0 0% 100% / 0.1;
+    
+    /* Gradients */
+    --gradient-dark: linear-gradient(135deg, hsl(0 0% 5%) 0%, hsl(0 0% 7%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 10% / 0.4) 0%, hsl(0 0% 6% / 0.6) 100%);
+    --gradient-neon: linear-gradient(135deg, hsl(142 100% 50%) 0%, hsl(142 100% 40%) 100%);
+    
+    /* Shadows */
+    --shadow-neon: 0 0 20px hsl(var(--neon-green) / 0.5);
+    --shadow-glass: 0 8px 32px 0 hsl(0 0% 0% / 0.37);
+  }
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    /* Primary and accent per request */
+    --primary: 52 28% 50%; /* #f5f4ed */
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 15%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 15 54% 51%; /* #c6613f */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 15 54% 51%;
+
+    /* Keep radii and shadows */
+    --radius: 1rem;
+    --neon-green: 142 100% 50%;
+    --neon-green-glow: 142 100% 50%;
+    --glass-bg: 0 0% 100% / 0.6;
+    --glass-border: 0 0% 0% / 0.06;
+
+    --gradient-dark: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(0 0% 98%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100% / 0.8) 0%, hsl(0 0% 98% / 0.9) 100%);
+    --gradient-neon: linear-gradient(135deg, hsl(15 54% 51%) 0%, hsl(15 54% 46%) 100%);
+    --shadow-neon: 0 0 16px hsl(15 54% 51% / 0.4);
+    --shadow-glass: 0 8px 24px 0 hsl(0 0% 0% / 0.08);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Lustria', 'Noto Serif Devanagari', 'Noto Serif Bengali', 'Noto Serif Tamil', 'Noto Serif Telugu', 'Noto Serif', serif;
+  }
+}
+
+@layer components {
+  /* Voice Assistant Specific Styles */
+  .voice-assistant-bg {
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 25%, #0d1117 50%, #161b22 75%, #000000 100%);
+  }
+  
+  .glass-card-enhanced {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 
+      0 8px 32px 0 rgba(0, 0, 0, 0.37),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+  
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+  
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+    }
+    50% {
+      box-shadow: 0 0 40px rgba(34, 197, 94, 0.8), 0 0 60px rgba(34, 197, 94, 0.4);
+    }
+  }
+
+  /* Processing equalizer animation */
+  .processing-eq {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    height: 24px;
+  }
+  .processing-eq .eq-bar {
+    width: 4px;
+    height: 8px;
+    border-radius: 2px;
+    background: #22c55e; /* dark theme default: green */
+    animation: eq-bounce 1s ease-in-out infinite;
+  }
+  .processing-eq .eq-bar:nth-child(1) { animation-delay: 0s; }
+  .processing-eq .eq-bar:nth-child(2) { animation-delay: 0.1s; }
+  .processing-eq .eq-bar:nth-child(3) { animation-delay: 0.2s; }
+  .processing-eq .eq-bar:nth-child(4) { animation-delay: 0.3s; }
+  .processing-eq .eq-bar:nth-child(5) { animation-delay: 0.4s; }
+
+  @keyframes eq-bounce {
+    0%, 100% { height: 8px; opacity: 0.6; }
+    50% { height: 24px; opacity: 1; }
+  }
+  
+  .gradient-text {
+    background: linear-gradient(135deg, #22c55e 0%, #10b981 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .voice-message-user {
+    background: linear-gradient(135deg, #22c55e 0%, #10b981 100%);
+    color: #000000;
+  }
+  
+  .voice-message-assistant {
+    background: rgba(55, 65, 81, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .mic-button-listening {
+    background: linear-gradient(135deg, #22c55e 0%, #10b981 100%);
+    box-shadow: 
+      0 0 20px rgba(34, 197, 94, 0.5),
+      0 0 40px rgba(34, 197, 94, 0.3);
+  }
+  
+  .mic-button-processing {
+    background: #4b5563;
+    cursor: not-allowed;
+  }
+  
+  .mic-button-idle {
+    background: #374151;
+    transition: all 0.3s ease;
+  }
+  
+  .mic-button-idle:hover {
+    background: #4b5563;
+    transform: scale(1.05);
+  }
+  
+  /* Scrollbar Styling */
+  .voice-messages::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .voice-messages::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+  }
+  
+  .voice-messages::-webkit-scrollbar-thumb {
+    background: rgba(34, 197, 94, 0.5);
+    border-radius: 3px;
+  }
+  
+  .voice-messages::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 197, 94, 0.7);
+  }
+  
+  /* Language Selector Styles */
+  .language-selector {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    backdrop-filter: blur(10px);
+  }
+  
+  .language-selector:hover {
+    border-color: rgba(34, 197, 94, 0.5);
+  }
+  
+  /* Status Indicator Animations */
+  .status-listening {
+    color: #22c55e;
+    animation: pulse 1.5s ease-in-out infinite;
+  }
+  
+  .status-processing {
+    color: #f59e0b;
+  }
+  
+  .status-speaking {
+    color: #3b82f6;
+    animation: pulse 1s ease-in-out infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+  
+  /* Mobile Responsiveness */
+  @media (max-width: 640px) {
+    .voice-assistant-container {
+      padding: 1rem;
+    }
+    
+    .mic-button {
+      height: 4rem;
+      width: 4rem;
+    }
+    
+    .voice-messages {
+      max-height: 300px;
+    }
+  }
+}
+
+@layer components {
+  /* Light theme overrides for Voice Assistant */
+  .light .voice-assistant-bg {
+    background: linear-gradient(135deg, #ffffff 0%, #f7fafc 25%, #f3f4f6 50%, #eef2f7 75%, #ffffff 100%);
+  }
+
+  .light .glass-card-enhanced {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  }
+
+  .light .gradient-text {
+    background: linear-gradient(135deg, #f97316 0%, #fb923c 100%); /* orange accent */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .light .voice-message-user {
+    background: linear-gradient(135deg, #fdba74 0%, #f59e0b 100%); /* orange bubble */
+    color: #3b2510;
+  }
+
+  .light .voice-message-assistant {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    color: #111827;
+  }
+
+  .light .language-selector {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(245, 158, 11, 0.35); /* orange border */
+  }
+
+  .light .mic-button-idle {
+    background: #e5e7eb;
+  }
+
+  .light .mic-button-idle:hover {
+    background: #d1d5db;
+  }
+
+  .light .mic-button-processing {
+    background: #d1d5db;
+  }
+
+  .light .status-listening { color: #f59e0b; } /* orange */
+  .light .status-processing { color: #ea580c; } /* deep orange */
+  .light .status-speaking { color: #f97316; }
+
+  .light .voice-messages::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.06);
+  }
+
+  .light .voice-messages::-webkit-scrollbar-thumb {
+    background: rgba(234, 88, 12, 0.45); /* orange */
+  }
+}

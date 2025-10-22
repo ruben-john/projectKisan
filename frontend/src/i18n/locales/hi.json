@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "होम",
+    "cropHealth": "फसल स्वास्थ्य",
+    "marketPrices": "बाज़ार मूल्य",
+    "voiceAssistant": "ध्वनि सहायक",
+    "settings": "सेटिंग्स"
+  },
+  "home": {
+    "welcome": "प्रोजेक्ट किसान में आपका स्वागत है",
+    "subtitle": "आपकी भाषा में AI-संचालित कृषि सहायता",
+    "cropHealthCard": "फसल स्वास्थ्य",
+    "cropHealthDesc": "AI से रोग का पता लगाएं",
+    "marketPricesCard": "बाज़ार मूल्य",
+    "marketPricesDesc": "लाइव मंडी दरें",
+    "voiceAssistantCard": "ध्वनि सहायक",
+    "voiceAssistantDesc": "अपनी भाषा में सवाल पूछें"
+  },
+  "cropHealth": {
+    "title": "AI फसल रोग पहचान",
+    "uploadLabel": "फसल की तस्वीर अपलोड करें",
+    "dragDrop": "ड्रैग और ड्रॉप करें या अपलोड करें",
+    "analyzeBtn": "फसल का विश्लेषण करें",
+    "analyzing": "विश्लेषण हो रहा है...",
+    "results": "विश्लेषण परिणाम",
+    "diseaseName": "रोग का नाम",
+    "confidence": "विश्वास",
+    "severity": "गंभीरता",
+    "remedy": "अनुशंसित उपचार"
+  },
+  "marketPrices": {
+    "title": "लाइव मंडी मूल्य",
+    "selectCommodity": "फसल चुनें",
+    "fetchPrices": "मूल्य प्राप्त करें",
+    "loading": "लोड हो रहा है...",
+    "mandi": "मंडी",
+    "district": "जिला",
+    "price": "मूल्य (₹/क्विंटल)",
+    "change": "परिवर्तन"
+  },
+  "voiceAssistant": {
+    "title": "ध्वनि सहायक",
+    "listening": "सुन रहा है...",
+    "speak": "अब बोलें",
+    "response": "जवाब"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "language": "भाषा",
+    "darkMode": "डार्क मोड",
+    "offline": "ऑफलाइन मोड"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "হোম",
+    "cropHealth": "ফসলের স্বাস্থ্য",
+    "marketPrices": "বাজার মূল্য",
+    "voiceAssistant": "ভয়েস অ্যাসিস্ট্যান্ট",
+    "settings": "সেটিংস"
+  },
+  "home": {
+    "welcome": "প্রজেক্ট কিষাণে স্বাগতম",
+    "subtitle": "আপনার ভাষায় AI-চালিত কৃষি সহায়তা",
+    "cropHealthCard": "ফসলের স্বাস্থ্য",
+    "cropHealthDesc": "AI দিয়ে রোগ সনাক্ত করুন",
+    "marketPricesCard": "বাজার মূল্য",
+    "marketPricesDesc": "লাইভ মান্ডি দর",
+    "voiceAssistantCard": "ভয়েস অ্যাসিস্ট্যান্ট",
+    "voiceAssistantDesc": "আপনার ভাষায় প্রশ্ন করুন"
+  },
+  "cropHealth": {
+    "title": "AI ফসল রোগ সনাক্তকরণ",
+    "uploadLabel": "ফসলের ছবি আপলোড করুন",
+    "dragDrop": "ড্র্যাগ এবং ড্রপ বা আপলোড করুন",
+    "analyzeBtn": "ফসল বিশ্লেষণ",
+    "analyzing": "বিশ্লেষণ করা হচ্ছে...",
+    "results": "বিশ্লেষণ ফলাফল",
+    "diseaseName": "রোগের নাম",
+    "confidence": "আত্মবিশ্বাস",
+    "severity": "তীব্রতা",
+    "remedy": "প্রস্তাবিত চিকিৎসা"
+  },
+  "marketPrices": {
+    "title": "লাইভ মান্ডি মূল্য",
+    "selectCommodity": "ফসল নির্বাচন করুন",
+    "fetchPrices": "মূল্য পান",
+    "loading": "লোড হচ্ছে...",
+    "mandi": "মান্ডি",
+    "district": "জেলা",
+    "price": "মূল্য (₹/কুইন্টাল)",
+    "change": "পরিবর্তন"
+  },
+  "voiceAssistant": {
+    "title": "ভয়েস অ্যাসিস্ট্যান্ট",
+    "listening": "শুনছে...",
+    "speak": "এখন বলুন",
+    "response": "প্রতিক্রিয়া"
+  },
+  "settings": {
+    "title": "সেটিংস",
+    "language": "ভাষা",
+    "darkMode": "ডার্ক মোড",
+    "offline": "অফলাইন মোড"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "హోమ్",
+    "cropHealth": "పంట ఆరోగ్యం",
+    "marketPrices": "మార్కెట్ ధరలు",
+    "voiceAssistant": "వాయిస్ అసిస్టెంట్",
+    "settings": "సెట్టింగ్‌లు"
+  },
+  "home": {
+    "welcome": "ప్రాజెక్ట్ కిసాన్‌కు స్వాగతం",
+    "subtitle": "మీ భాషలో AI-ఆధారిత వ్యవసాయ సహాయం",
+    "cropHealthCard": "పంట ఆరోగ్యం",
+    "cropHealthDesc": "AI తో వ్యాధులను గుర్తించండి",
+    "marketPricesCard": "మార్కెట్ ధరలు",
+    "marketPricesDesc": "లైవ్ మండి రేట్లు",
+    "voiceAssistantCard": "వాయిస్ అసిస్టెంట్",
+    "voiceAssistantDesc": "మీ భాషలో ప్రశ్నలు అడగండి"
+  },
+  "cropHealth": {
+    "title": "AI పంట వ్యాధి గుర్తింపు",
+    "uploadLabel": "పంట చిత్రాన్ని అప్‌లోడ్ చేయండి",
+    "dragDrop": "డ్రాగ్ & డ్రాప్ లేదా అప్‌లోడ్ చేయండి",
+    "analyzeBtn": "పంట విశ్లేషణ",
+    "analyzing": "విశ్లేషిస్తోంది...",
+    "results": "విశ్లేషణ ఫలితాలు",
+    "diseaseName": "వ్యాధి పేరు",
+    "confidence": "విశ్వాసం",
+    "severity": "తీవ్రత",
+    "remedy": "సిఫార్సు చేసిన చికిత్స"
+  },
+  "marketPrices": {
+    "title": "లైవ్ మండి ధరలు",
+    "selectCommodity": "పంటను ఎంచుకోండి",
+    "fetchPrices": "ధరలను పొందండి",
+    "loading": "లోడ్ అవుతోంది...",
+    "mandi": "మండి",
+    "district": "జిల్లా",
+    "price": "ధర (₹/క్వింటాల్)",
+    "change": "మార్పు"
+  },
+  "voiceAssistant": {
+    "title": "వాయిస్ అసిస్టెంట్",
+    "listening": "వింటోంది...",
+    "speak": "ఇప్పుడు మాట్లాడండి",
+    "response": "స్పందన"
+  },
+  "settings": {
+    "title": "సెట్టింగ్‌లు",
+    "language": "భాష",
+    "darkMode": "డార్క్ మోడ్",
+    "offline": "ఆఫ్‌లైన్ మోడ్"
+  }
+}

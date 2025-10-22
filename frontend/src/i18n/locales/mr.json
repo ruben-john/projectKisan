@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "होम",
+    "cropHealth": "पीक आरोग्य",
+    "marketPrices": "बाजार दर",
+    "voiceAssistant": "व्हॉइस असिस्टंट",
+    "settings": "सेटिंग्ज"
+  },
+  "home": {
+    "welcome": "प्रोजेक्ट किसानमध्ये आपले स्वागत आहे",
+    "subtitle": "तुमच्या भाषेत AI-आधारित शेती सहाय्य",
+    "cropHealthCard": "पीक आरोग्य",
+    "cropHealthDesc": "AI सह रोग शोधा",
+    "marketPricesCard": "बाजार दर",
+    "marketPricesDesc": "लाइव्ह मंडी दर",
+    "voiceAssistantCard": "व्हॉइस असिस्टंट",
+    "voiceAssistantDesc": "तुमच्या भाषेत प्रश्न विचारा"
+  },
+  "cropHealth": {
+    "title": "AI पीक रोग ओळख",
+    "uploadLabel": "पिकाचा फोटो अपलोड करा",
+    "dragDrop": "ड्रॅग आणि ड्रॉप किंवा अपलोड करा",
+    "analyzeBtn": "पीक विश्लेषण",
+    "analyzing": "विश्लेषण करत आहे...",
+    "results": "विश्लेषण परिणाम",
+    "diseaseName": "रोगाचे नाव",
+    "confidence": "विश्वास",
+    "severity": "तीव्रता",
+    "remedy": "शिफारस केलेले उपचार"
+  },
+  "marketPrices": {
+    "title": "लाइव्ह मंडी दर",
+    "selectCommodity": "पीक निवडा",
+    "fetchPrices": "दर मिळवा",
+    "loading": "लोड होत आहे...",
+    "mandi": "मंडी",
+    "district": "जिल्हा",
+    "price": "किंमत (₹/क्विंटल)",
+    "change": "बदल"
+  },
+  "voiceAssistant": {
+    "title": "व्हॉइस असिस्टंट",
+    "listening": "ऐकत आहे...",
+    "speak": "आता बोला",
+    "response": "प्रतिसाद"
+  },
+  "settings": {
+    "title": "सेटिंग्ज",
+    "language": "भाषा",
+    "darkMode": "डार्क मोड",
+    "offline": "ऑफलाइन मोड"
+  }
+}

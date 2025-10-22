@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "முகப்பு",
+    "cropHealth": "பயிர் ஆரோக்கியம்",
+    "marketPrices": "சந்தை விலைகள்",
+    "voiceAssistant": "குரல் உதவியாளர்",
+    "settings": "அமைப்புகள்"
+  },
+  "home": {
+    "welcome": "திட்ட கிசான் வரவேற்கிறது",
+    "subtitle": "உங்கள் மொழியில் AI-இயக்கப்படும் விவசாய உதவி",
+    "cropHealthCard": "பயிர் ஆரோக்கியம்",
+    "cropHealthDesc": "AI மூலம் நோய்களைக் கண்டறியுங்கள்",
+    "marketPricesCard": "சந்தை விலைகள்",
+    "marketPricesDesc": "நேரடி மண்டி விலைகள்",
+    "voiceAssistantCard": "குரல் உதவியாளர்",
+    "voiceAssistantDesc": "உங்கள் மொழியில் கேள்விகள் கேளுங்கள்"
+  },
+  "cropHealth": {
+    "title": "AI பயிர் நோய் கண்டறிதல்",
+    "uploadLabel": "பயிர் படத்தை பதிவேற்றவும்",
+    "dragDrop": "இழுத்து விடவும் அல்லது பதிவேற்றவும்",
+    "analyzeBtn": "பயிர் பகுப்பாய்வு",
+    "analyzing": "பகுப்பாய்வு செய்கிறது...",
+    "results": "பகுப்பாய்வு முடிவுகள்",
+    "diseaseName": "நோய் பெயர்",
+    "confidence": "நம்பிக்கை",
+    "severity": "தீவிரம்",
+    "remedy": "பரிந்துரைக்கப்பட்ட சிகிச்சை"
+  },
+  "marketPrices": {
+    "title": "நேரடி மண்டி விலைகள்",
+    "selectCommodity": "பயிரைத் தேர்ந்தெடுக்கவும்",
+    "fetchPrices": "விலைகளைப் பெறுக",
+    "loading": "ஏற்றுகிறது...",
+    "mandi": "மண்டி",
+    "district": "மாவட்டம்",
+    "price": "விலை (₹/குவிண்டால்)",
+    "change": "மாற்றம்"
+  },
+  "voiceAssistant": {
+    "title": "குரல் உதவியாளர்",
+    "listening": "கேட்கிறது...",
+    "speak": "இப்போது பேசுங்கள்",
+    "response": "பதில்"
+  },
+  "settings": {
+    "title": "அமைப்புகள்",
+    "language": "மொழி",
+    "darkMode": "இருண்ட பயன்முறை",
+    "offline": "ஆஃப்லைன் பயன்முறை"
+  }
+}

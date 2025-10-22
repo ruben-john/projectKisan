@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "home": "Home",
+    "cropHealth": "Crop Health",
+    "marketPrices": "Market Prices",
+    "voiceAssistant": "Voice Assistant",
+    "settings": "Settings"
+  },
+  "home": {
+    "welcome": "Welcome to Project Kisan",
+    "subtitle": "AI-powered farming assistance in your language",
+    "cropHealthCard": "Crop Health",
+    "cropHealthDesc": "Detect diseases with AI",
+    "marketPricesCard": "Market Prices",
+    "marketPricesDesc": "Live mandi rates",
+    "voiceAssistantCard": "Voice Assistant",
+    "voiceAssistantDesc": "Ask questions in your language"
+  },
+  "cropHealth": {
+    "title": "AI Crop Disease Detection",
+    "uploadLabel": "Upload or capture crop image",
+    "dragDrop": "Drag & drop or click to upload",
+    "analyzeBtn": "Analyze Crop",
+    "analyzing": "Analyzing...",
+    "results": "Analysis Results",
+    "diseaseName": "Disease Name",
+    "confidence": "Confidence",
+    "severity": "Severity",
+    "remedy": "Recommended Treatment"
+  },
+  "marketPrices": {
+    "title": "Live Mandi Prices",
+    "subtitle": "Track real-time crop prices across major mandis in India",
+    "selectCrop": "Select Crop",
+    "fetchPrices": "Fetch Prices",
+    "loading": "Loading...",
+    "pricesUpdated": "Prices updated successfully",
+    "fetchError": "Failed to fetch prices",
+    "mandi": "Mandi",
+    "district": "District",
+    "price": "Price (₹/Quintal)",
+    "change": "Change",
+    "season": "Season",
+    "growthPeriod": "Growth Period",
+    "avgYield": "Avg Yield",
+    "majorStates": "Major States",
+    "uses": "Uses",
+    "priceChart": "30-Day Price Trend",
+    "currentPrices": "Current Market Prices"
+  },
+  "voiceAssistant": {
+    "title": "Voice Assistant",
+    "listening": "Listening...",
+    "speak": "Speak Now",
+    "response": "Response"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "darkMode": "Dark Mode",
+    "offline": "Offline Mode"
+  }
+}
